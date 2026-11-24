@@ -1,9 +1,48 @@
-#container {
-background-color:#423E28;
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background-color: #14342B;
+}
+
+
+.container {
+background-color:#F19933;
 display: grid;
+justify-content: center;
 height: 200 vh;
 grid-template-columns: 5%,22.5%,22.5%,22.5%,22.5%,5%;
 grid-template-rows: auto;
+}
+body {
+    background: #14342B;
+}
+.card {
+    width: 220px;
+    height: 400px;
+    margin: 10px;
+    border-radius: 15px;
+    background: #14342B;
+    color: #33f198;
+}
+.card_image {
+    background-color: aliceblue;
+    height: 150px;
+    margin-bottom: 15px;
+    border-radius: 15px 15px 0 0;
+}
+.card h2 {
+    padding: 10px;
+}
+.card p {
+    padding: 10px;
+}
+.card a {
+    color: #9833F1;
+    text-align: center;
+    display: block;
+    padding: 15px 20px;
+    margin: 20px 50px;
 }
 #page1 {
 grid-template-areas: 
@@ -52,8 +91,5 @@ footer {
     justify-content: center;
     align-items: center;
     background-color: chartreuse;
-
-}
-ul {
 
 }
